@@ -1,1 +1,1 @@
-"""Standalone Python database foundation for the care-navigation project."""
+"""Python backend package for the database foundation and read-only ML-results service."""
